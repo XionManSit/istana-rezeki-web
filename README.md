@@ -4,9 +4,11 @@ Game arkade web satu pemain dengan koin virtual. Tidak ada pembelian, pencairan,
 
 ## Mainkan
 
-Buka [situs game](https://xionmansit.github.io/istana-rezeki-web/). Putar HP ke landscape untuk tampilan seperti mesin arkade. Untuk bermain offline, simpan `index.html` dan `game.css` di folder yang sama. Browser yang mendukung penyimpanan lokal akan menyimpan saldo dan putaran gratis.
+Buka [situs game](https://xionmansit.github.io/istana-rezeki-web/). Putar HP ke landscape untuk tampilan seperti mesin arkade. Untuk bermain offline, simpan `index.html`, `game.css`, dan `luxury.css` di folder yang sama. Browser yang mendukung penyimpanan lokal akan menyimpan saldo dan putaran gratis.
 
 - **− / + / MAX** memilih biaya putaran (5–100 koin virtual).
+- **⛶** membuka layar penuh bila didukung browser. Jika tidak, tombol mengaktifkan mode layar lebar; putar HP secara manual.
+- **AUTO** menjalankan maksimal 10 putaran, dengan tombol STOP AUTO untuk membatalkan putaran berikutnya. Sesi juga berhenti saat Scatter membuka bonus, saldo habis, atau tab ditinggalkan.
 - **SPIN** memutar lima gulungan. **STOP** hanya mempercepat animasi dan tidak mengubah hasil.
 - Sembilan jalur dinilai dari kiri. Wild Merah memenuhi gulungan tanpa menutupi Scatter; Wild Biru menggantikan simbol biasa.
 - Tiga Scatter atau lebih membuka 8 putaran gratis dengan hadiah ×2. Tabel pembayaran dan diagram jalur tersedia lewat tombol **ⓘ**.

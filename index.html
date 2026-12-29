@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Istana Rezeki · Aula Emas</title>
-<link rel="stylesheet" href="game.css?v=2"></head>
+<link rel="stylesheet" href="game.css?v=2">
+<link rel="stylesheet" href="luxury.css?v=3"></head>
 <body><main><div class="arena"><svg class="hall" viewBox="0 0 960 465" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#037fb3"/><stop offset="1" stop-color="#48c9cd"/></linearGradient><linearGradient id="wall"><stop stop-color="#621c18"/><stop offset=".7" stop-color="#a95026"/><stop offset="1" stop-color="#4d1716"/></linearGradient><g id="wing"><path fill="url(#wall)" stroke="#3b1616" stroke-width="6" d="M0 0 214 73V307L0 402Z"/><path fill="#421319" d="M0 0h150l83 70-19 18z"/><path fill="#da782c" d="M32 89 152 125v97L32 249Z"/><path fill="#58221c" d="M44 210 162 185v94L44 332Z"/><path fill="none" stroke="#c9793e" stroke-width="7" d="M45 40v303M156 73v214M0 353l213-71M0 374l213-79"/><path fill="#5b251b" d="M0 389l212-85 20 17L0 444Z"/><path fill="none" stroke="#c38657" stroke-width="7" d="M0 411l228-97M0 435l241-110"/><path stroke="#48221b" stroke-width="4" d="M103 35v23"/><ellipse cx="103" cy="72" rx="25" ry="20" fill="#d42b29" stroke="#ff9a42" stroke-width="3"/><path d="M96 91h14l-2 17H98z" fill="#ffc564"/></g></defs><path fill="url(#sky)" d="M0 0h960v465H0z"/><path fill="#d58b51" d="M0 306h960v159H0z"/><use href="#wing"/><use href="#wing" transform="translate(960) scale(-1 1)"/></svg><header><svg class="palace" viewBox="0 0 500 74" aria-hidden="true"><defs><linearGradient id="roof" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b33e3c"/><stop offset="1" stop-color="#591724"/></linearGradient></defs><path d="M9 35Q62 44 100 19L180 20Q220 17 250 4Q280 17 320 20L400 19Q438 44 491 35Q467 59 399 57H101Q33 59 9 35Z" fill="#4d151e" stroke="#e9ad60" stroke-width="2"/><path d="M23 41Q80 48 109 26H184Q222 22 250 11Q278 22 316 26H391Q420 48 477 41L446 51H54Z" fill="url(#roof)" stroke="#a95d39"/><path d="M68 56h364v8H68z" fill="#8f3029" stroke="#e7a655"/><path d="m250 22 14 10-14 10-14-10z" fill="#f3bb64"/><path d="M102 32h103m90 0h103M91 41h117m84 0h117" stroke="#d88352" stroke-width="1" opacity=".8"/>
 </svg><h1>Istana Rezeki</h1></header>
-<div class="topbar"><div class="coin-pill" aria-label="Saldo koin virtual"><span aria-hidden="true">◈</span> <strong id="balance">500</strong></div><div class="virtual">KOIN VIRTUAL</div><button id="settings" type="button" aria-label="Pengaturan">⚙</button></div>
+<div class="topbar"><div class="coin-pill" aria-label="Saldo koin virtual"><span aria-hidden="true">◈</span> <strong id="balance">500</strong></div><div class="virtual">KOIN VIRTUAL</div><div class="top-actions"><button id="fullscreen" type="button" aria-label="Masuk layar penuh" title="Layar penuh">⛶</button><button id="settings" type="button" aria-label="Pengaturan">⚙</button></div></div>
 <section class="cabinet" aria-label="Meja permainan"><div class="board-top"><strong>◆ MESIN 05</strong><span>5 GULUNGAN · 9 JALUR</span><strong id="mode">NORMAL</strong></div><div class="lanes"><aside class="lane left" aria-label="Jalur kiri"></aside><div class="stage" id="stage"><div class="reels" id="reels" aria-label="Hasil gulungan"></div><noscript><p class="noscript">Aktifkan JavaScript di browser untuk memainkan game.</p></noscript><svg id="line-layer" class="line-layer" aria-hidden="true"></svg></div><aside class="lane right" aria-label="Jalur kanan"></aside></div></section>
-<div class="console"><button id="info" type="button" aria-label="Aturan permainan">ⓘ</button><div class="stake"><button id="minus" type="button" aria-label="Kurangi biaya putaran">−</button><div><span class="cap">Koin per putaran</span><strong id="stake">10</strong></div><button id="plus" type="button" aria-label="Tambah biaya putaran">+</button></div><div class="readout"><p class="status" id="status" role="status" aria-atomic="true">Tekan SPIN untuk mulai. STOP mempercepat gulungan.</p><div class="mini">Hadiah <strong id="win">0</strong><span>Gratis <strong id="free">0</strong></span></div></div><button id="max" type="button">MAX</button><button id="spin" type="button">SPIN</button></div>
+<div class="console"><button id="info" type="button" aria-label="Aturan permainan">ⓘ</button><div class="stake"><button id="minus" type="button" aria-label="Kurangi biaya putaran">−</button><div><span class="cap">Koin per putaran</span><strong id="stake">10</strong></div><button id="plus" type="button" aria-label="Tambah biaya putaran">+</button></div><div class="readout"><p class="status" id="status" role="status" aria-atomic="true">Tekan SPIN untuk mulai. STOP mempercepat gulungan.</p><div class="mini">Hadiah <strong id="win">0</strong><span>Gratis <strong id="free">0</strong></span></div></div><button id="max" type="button">MAX</button><button id="auto" type="button" aria-pressed="false" aria-label="Auto Spin, 10 putaran"><span aria-hidden="true">⟳</span> AUTO</button><button id="spin" type="button">SPIN</button></div>
 </div><dialog class="bonus-scene" id="setup-scene" aria-labelledby="setup-title"><div class="bonus-inner"><h2 id="setup-title">Pengaturan</h2><button id="turbo" type="button" aria-pressed="false">Turbo</button><button id="sound" type="button" aria-pressed="false">Suara</button><button id="reset" type="button">Reset saldo</button><form method="dialog"><button>Tutup</button></form></div></dialog>
-<details id="rules"><summary>Aturan &amp; tabel hadiah</summary><ul class="legend"><li>Atur biaya putaran dengan − / +, atau pilih MAX. Hadiah berubah sebanding dengan biaya; total dibulatkan ke bawah. Selama bonus, biaya terkunci pada nilai pemicu dan saldo tidak dipotong.</li><li>Jalur dinilai dari kiri: tiga baris lurus, dua bentuk V, dua zigzag, dan dua jalur bertangga. Hadiah semua jalur menang dijumlahkan.</li><li>Wild Merah dan Wild Biru menggantikan simbol biasa, bukan Scatter. Jika Wild Merah muncul, seluruh gulungannya menjadi Wild kecuali sel Scatter. Jalur yang hanya berisi Wild dihitung sebagai simbol biasa bernilai tertinggi.</li><li>Tiga Scatter atau lebih di mana saja memberi 8 putaran gratis. Tekan Putar untuk memakai satu putaran gratis; hadiah jalur saat bonus dilipatgandakan. Scatter bisa menambah putaran gratis, hingga 24 tersimpan.</li></ul><table class="rule-table"><caption>Hadiah per jalur pada biaya 10 koin</caption><thead><tr><th scope="col">Simbol</th><th scope="col">3 sama</th><th scope="col">4 sama</th><th scope="col">5 sama</th></tr></thead><tbody id="paytable"></tbody></table><div class="lines" id="rules-lines" aria-label="Peta sembilan jalur"></div><p>Peluang per sel sebelum Wild Merah mengembang: Koin 27%, Lampion 22%, Giok 18%, Kipas 14%, Naga 10%, Wild Merah 2%, Wild Biru 4%, Scatter 3%. Setiap sel diacak secara independen.</p></details><footer>Desain orisinal · Tidak terhubung ke Higgs Domino Island</footer>
+<details id="rules"><summary>Aturan &amp; tabel hadiah</summary><ul class="legend"><li>AUTO menjalankan maksimal 10 putaran dan berhenti saat bonus terbuka, saldo tidak cukup, atau tab ditinggalkan. Tekan STOP AUTO untuk membatalkan putaran berikutnya.</li><li>Atur biaya putaran dengan − / +, atau pilih MAX. Hadiah berubah sebanding dengan biaya; total dibulatkan ke bawah. Selama bonus, biaya terkunci pada nilai pemicu dan saldo tidak dipotong.</li><li>Jalur dinilai dari kiri: tiga baris lurus, dua bentuk V, dua zigzag, dan dua jalur bertangga. Hadiah semua jalur menang dijumlahkan.</li><li>Wild Merah dan Wild Biru menggantikan simbol biasa, bukan Scatter. Jika Wild Merah muncul, seluruh gulungannya menjadi Wild kecuali sel Scatter. Jalur yang hanya berisi Wild dihitung sebagai simbol biasa bernilai tertinggi.</li><li>Tiga Scatter atau lebih di mana saja memberi 8 putaran gratis. Tekan Putar untuk memakai satu putaran gratis; hadiah jalur saat bonus dilipatgandakan. Scatter bisa menambah putaran gratis, hingga 24 tersimpan.</li></ul><table class="rule-table"><caption>Hadiah per jalur pada biaya 10 koin</caption><thead><tr><th scope="col">Simbol</th><th scope="col">3 sama</th><th scope="col">4 sama</th><th scope="col">5 sama</th></tr></thead><tbody id="paytable"></tbody></table><div class="lines" id="rules-lines" aria-label="Peta sembilan jalur"></div><p>Peluang per sel sebelum Wild Merah mengembang: Koin 27%, Lampion 22%, Giok 18%, Kipas 14%, Naga 10%, Wild Merah 2%, Wild Biru 4%, Scatter 3%. Setiap sel diacak secara independen.</p></details><footer>Desain orisinal · Tidak terhubung ke Higgs Domino Island</footer>
 <dialog id="bonus-scene" class="bonus-scene" aria-labelledby="bonus-title"><div class="bonus-inner"><div class="cap">Ruang Bonus · Scatter</div><div class="bonus-medal" id="medal" aria-hidden="true">8</div><h2 id="bonus-title">Putaran gratis</h2><p id="bonus-copy"></p><p>Hadiah jalur dikalikan <strong>×2</strong> selama bonus.</p><form method="dialog"><button id="bonus-continue">Lanjut ke gulungan</button></form></div></dialog>
 </main><script>
 'use strict';
@@ -15,7 +16,7 @@ const symbols=[['coin','◈','KOIN',27,[4,10,25]],['lamp','🏮','BEDUK',22,[6,1
 const payline=[[0,0,0,0,0],[1,1,1,1,1],[2,2,2,2,2],[0,1,2,1,0],[2,1,0,1,2],[0,1,0,1,0],[2,1,2,1,2],[0,0,1,2,2],[2,2,1,0,0]];
 const isWild=x=>x===5||x===6, cap=24, key='istana-rezeki-v1';
 const $=id=>document.getElementById(id), reduce=matchMedia('(prefers-reduced-motion: reduce)');
-const stakes=[5,10,20,50,100];let stake=10,bonusStake=10;let balance=500,free=0,win=0,busy=false,turbo=false,sound=false,audio,winning=[],glides=[];
+const stakes=[5,10,20,50,100];let stake=10,bonusStake=10;let balance=500,free=0,win=0,busy=false,turbo=false,sound=false,audio,winning=[],glides=[],autoLeft=0,autoTimer=0;
 const svgNS='http://www.w3.org/2000/svg';
 const artwork=[
  `<circle cx="30" cy="24" r="18" fill="#f2a52c" stroke="#8f3c23" stroke-width="3"/><circle cx="30" cy="24" r="13" fill="#ffe58d" stroke="#b45b24" stroke-width="2"/><path fill="#a84926" d="M25 19h10v10H25z"/>`,
@@ -35,7 +36,7 @@ function showPaths(){
 }
 try{const s=JSON.parse(localStorage.getItem(key));if(s&&Number.isSafeInteger(s.balance)&&s.balance>=0&&Number.isInteger(s.free)&&s.free>=0&&s.free<=cap){({balance,free}=s);if(stakes.includes(s.stake))stake=s.stake;if(stakes.includes(s.bonusStake))bonusStake=s.bonusStake;}}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify({balance,free,stake,bonusStake}));}catch{}}
-function render(){ $('balance').textContent=balance.toLocaleString('id-ID');$('free').textContent=free;$('win').textContent=win.toLocaleString('id-ID');$('mode').textContent=free?'BONUS':'NORMAL';$('spin').textContent=busy?'STOP':free?'SPIN GRATIS':'SPIN';$('stake').textContent=free?bonusStake:stake;$('minus').disabled=busy||free>0||stake===stakes[0];$('plus').disabled=busy||free>0||stake===stakes.at(-1);$('max').disabled=busy||free>0||stake===stakes.at(-1);$('spin').disabled=!busy&&!free&&balance<stake;$('reset').disabled=busy; }
+function render(){ $('balance').textContent=balance.toLocaleString('id-ID');$('free').textContent=free;$('win').textContent=win.toLocaleString('id-ID');$('mode').textContent=free?'BONUS':'NORMAL';$('spin').textContent=busy?'STOP':free?'SPIN GRATIS':'SPIN';$('stake').textContent=free?bonusStake:stake;$('minus').disabled=busy||free>0||stake===stakes[0];$('plus').disabled=busy||free>0||stake===stakes.at(-1);$('max').disabled=busy||free>0||stake===stakes.at(-1);$('spin').disabled=!busy&&!free&&balance<stake;$('reset').disabled=busy;paintAuto(); }
 const cols=Array.from({length:5},(_,c)=>{
  const div=document.createElement('div');div.className='column';$('reels').append(div);
  return Array.from({length:3},(_,r)=>{const t=document.createElement('div');t.className='tile';const b=document.createElement('b'),s=document.createElement('small');b.setAttribute('aria-hidden','true');t.append(b,s);div.append(t);return t;});
@@ -75,6 +76,26 @@ function revealBonus(awarded,scatter){
  $('bonus-copy').textContent=`${scatter} Scatter memberi ${awarded} putaran gratis. Tersedia ${free} putaran bonus.`;
  if(typeof scene.showModal==='function')scene.showModal();
 }
+function paintAuto(){
+ const active=autoLeft>0||!!autoTimer;
+ $('auto').setAttribute('aria-pressed',String(active));
+ $('auto').textContent=active?`STOP AUTO (${autoLeft})`:'⟳ AUTO';
+ $('auto').setAttribute('aria-label',active?'Hentikan Auto Spin':'Auto Spin, 10 putaran');
+ $('auto').disabled=!active&&(busy||(!free&&balance<stake)||$('bonus-scene').open||$('setup-scene').open);
+}
+function stopAuto(){clearTimeout(autoTimer);autoTimer=0;autoLeft=0;paintAuto();}
+function canAuto(){return !document.hidden&&!$('bonus-scene').open&&!$('setup-scene').open&&(free>0||balance>=stake);}
+function queueAuto(){
+ if(!autoLeft||!canAuto()){stopAuto();return;}
+ autoTimer=setTimeout(()=>{autoTimer=0;if(!canAuto()||busy){stopAuto();return;}autoLeft--;spin();paintAuto();},650);
+ paintAuto();
+}
+$('auto').addEventListener('click',()=>{
+ if(autoLeft||autoTimer){stopAuto();return;}
+ if(busy||!canAuto())return;
+ autoLeft=9;spin();paintAuto();
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopAuto();});
 function spin(){
  if(busy||(!free&&balance<stake))return;
  const bonus=free>0, amount=bonus?bonusStake:stake;if(bonus)free--;else balance-=amount;
@@ -92,22 +113,43 @@ function spin(){
    const parts=[];if(score.lines)parts.push(`${score.lines} jalur menang · +${win} koin${bonus?' (bonus ×2)':''}`);
    if(awarded)parts.push(`${score.scatter} Scatter · +${awarded} putaran gratis`);
    if(!parts.length)parts.push('Belum ada kombinasi menang.');if(!free&&balance<stake)parts.push('Koin habis. Tekan Reset untuk main lagi.');
-   $('status').textContent=parts.join(' • ');if(awarded)revealBonus(awarded,score.scatter);
+   $('status').textContent=parts.join(' • ');if(awarded){stopAuto();revealBonus(awarded,score.scatter);paintAuto();}else queueAuto();
  }));
 }
-$('spin').addEventListener('click',()=>{if(busy){glides.forEach(anim=>{if(anim.playState==='running')anim.finish();});}else spin();});$('reset').addEventListener('click',()=>{if(busy)return;balance=500;free=0;stake=10;bonusStake=10;win=0;winning=[];showPaths();resultMode('');seed();save();render();$('status').textContent='Saldo dikembalikan ke 500 koin.';});
+$('spin').addEventListener('click',()=>{stopAuto();if(busy){glides.forEach(anim=>{if(anim.playState==='running')anim.finish();});}else spin();});$('reset').addEventListener('click',()=>{if(busy)return;stopAuto();balance=500;free=0;stake=10;bonusStake=10;win=0;winning=[];showPaths();resultMode('');seed();save();render();$('status').textContent='Saldo dikembalikan ke 500 koin.';});
 $('turbo').addEventListener('click',()=>{$('turbo').setAttribute('aria-pressed',String(turbo=!turbo));});
 $('sound').addEventListener('click',()=>{if(sound){sound=false;}else{const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio){$('status').textContent='Suara tidak tersedia di browser ini.';return;}try{audio=audio||new Audio();audio.resume().catch(()=>{});sound=true;note(500);}catch{sound=false;}}$('sound').setAttribute('aria-pressed',String(sound));});
 $('paytable').innerHTML=symbols.slice(0,5).map((s,i)=>`<tr><th scope="row">${s[2]}</th>${s[4].map(v=>`<td>${v}</td>`).join('')}</tr>`).join('');
 $('rules-lines').innerHTML=payline.map((p,i)=>`<div><svg viewBox="0 0 100 30" aria-hidden="true"><polyline points="${p.map((r,c)=>`${10+c*20},${5+r*10}`).join(' ')}"/></svg>Jalur ${i+1}</div>`).join('');
 if('ResizeObserver' in window)new ResizeObserver(()=>requestAnimationFrame(showPaths)).observe($('stage'));else window.addEventListener('resize',showPaths);
 document.querySelectorAll('.lane').forEach(lane=>{lane.innerHTML=[4,2,6,8,1,9,7,3,5].map(i=>`<b style="--h:${[0,90,17,211,4,272,46,203,68,178][i]}">${i}</b>`).join('');});
-function setStake(amount){if(!busy&&!free){stake=amount;save();render();}}
+function setStake(amount){if(!busy&&!free){stopAuto();stake=amount;save();render();}}
 $('minus').onclick=()=>setStake(stakes[Math.max(0,stakes.indexOf(stake)-1)]);
 $('plus').onclick=()=>setStake(stakes[Math.min(stakes.length-1,stakes.indexOf(stake)+1)]);
 $('max').onclick=()=>setStake(stakes.at(-1));
-$('settings').onclick=()=>$('setup-scene').showModal();
+$('settings').onclick=()=>{stopAuto();$('setup-scene').showModal();paintAuto();};
+$('setup-scene').addEventListener('close',paintAuto);
+const fullButton=$('fullscreen');
+fullButton.addEventListener('click',async()=>{
+ const root=document.documentElement;
+ if(document.fullscreenElement){try{await document.exitFullscreen();}catch{}return;}
+ if(root.requestFullscreen&&document.fullscreenEnabled){
+  try{await root.requestFullscreen();if(screen.orientation&&screen.orientation.lock){try{await screen.orientation.lock('landscape');}catch{}}return;}catch{}
+ }
+ const fit=document.body.classList.toggle('fit-screen');
+ fullButton.setAttribute('aria-pressed',String(fit));
+ fullButton.setAttribute('aria-label',fit?'Keluar mode layar lebar':'Masuk layar penuh');
+ $('status').textContent=fit?'Mode layar lebar aktif. Putar HP ke landscape.':'Mode layar lebar ditutup.';
+ window.scrollTo(0,0);
+});
+document.addEventListener('fullscreenchange',()=>{
+ const on=!!document.fullscreenElement;
+ fullButton.setAttribute('aria-pressed',String(on));
+ fullButton.setAttribute('aria-label',on?'Keluar layar penuh':'Masuk layar penuh');
+ if(!on&&screen.orientation&&screen.orientation.unlock){try{screen.orientation.unlock();}catch{}}
+ window.scrollTo(0,0);
+});
 $('info').onclick=()=>{$('rules').open=true;$('rules').scrollIntoView({block:'start'});$('rules').querySelector('summary').focus({preventScroll:true});};
-$('bonus-scene').addEventListener('close',()=>$('spin').focus());
+$('bonus-scene').addEventListener('close',()=>{paintAuto();$('spin').focus();});
 seed();render();if(!free&&balance<stake)$('status').textContent='Koin habis. Tekan Reset untuk main lagi.';
 </script></body></html>
