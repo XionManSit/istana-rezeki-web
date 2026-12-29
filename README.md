@@ -4,7 +4,7 @@ Game arkade web satu pemain dengan koin virtual. Tidak ada pembelian, pencairan,
 
 ## Mainkan
 
-Unduh `index.html`, lalu buka di browser. Putar HP ke landscape untuk tampilan seperti mesin arkade. CSS, ilustrasi SVG, dan JavaScript tertanam di satu file, sehingga dapat dimainkan offline. Browser yang mendukung penyimpanan lokal akan menyimpan saldo dan putaran gratis.
+Buka [situs game](https://xionmansit.github.io/istana-rezeki-web/). Putar HP ke landscape untuk tampilan seperti mesin arkade. Untuk bermain offline, simpan `index.html` dan `game.css` di folder yang sama. Browser yang mendukung penyimpanan lokal akan menyimpan saldo dan putaran gratis.
 
 - **− / + / MAX** memilih biaya putaran (5–100 koin virtual).
 - **SPIN** memutar lima gulungan. **STOP** hanya mempercepat animasi dan tidak mengubah hasil.
